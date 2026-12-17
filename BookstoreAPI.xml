@@ -55,4 +55,13 @@
     <Language>Eng</Language>
     <Cover>img/Cover.png</Cover>
   </Book>
+    <Book>
+    <ISBN>111</ISBN>
+    <Title>English Unlock</Title>
+    <Edition>10</Edition>
+    <CopyRight>@2024</CopyRight>
+    <Price>80</Price>
+    <Language>Eng</Language>
+    <Cover>img/engCover.png</Cover>
+  </Book>
 </BookStore>
