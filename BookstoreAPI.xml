@@ -12,7 +12,7 @@
   <Book>
     <ISBN>123987660</ISBN>
     <Title>java Programming</Title>
-    <Edition>16</Edition>
+    <Ed>16</Ed>
     <CopyRight>@2026</CopyRight>
     <Price>180</Price>
     <Language>Eng</Language>
